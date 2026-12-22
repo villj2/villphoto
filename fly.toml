@@ -1,5 +1,5 @@
 # App names are unique across all of Fly.io; change this if it is taken.
-app = "villphoto-hello-goat"
+app = "villphoto"
 primary_region = "fra" # Frankfurt
 
 [http_service]
