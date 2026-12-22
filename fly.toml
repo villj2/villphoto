@@ -1,0 +1,15 @@
+# App names are unique across all of Fly.io; change this if it is taken.
+app = "villphoto-hello-goat"
+primary_region = "fra" # Frankfurt
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  # Stop the machine when idle and start it again on the next request
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
